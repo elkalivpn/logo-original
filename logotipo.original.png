@@ -1,0 +1,6 @@
+cd /workspaces/logo-original
+mkdir -p images
+cp /Users/mrhardcore/Deskto/logo-original.png images/
+git add images/logo-original.png
+git commit -m "Subo imagen"
+git push origin main
